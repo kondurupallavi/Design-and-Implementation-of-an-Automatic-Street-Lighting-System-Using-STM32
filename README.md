@@ -11,7 +11,7 @@ To design and implement an **Automatic Street Lighting System using STM32 Nucleo
 - STM32 Nucleo-L031K6
 - Potentiometer to simulate an LDR/light sensor
 - LED to represent the streetlight
-- 220 Ω resistor
+- 220 Ω resistor 
 - Wokwi Simulator
 - Connecting wires
 - Serial Monitor
